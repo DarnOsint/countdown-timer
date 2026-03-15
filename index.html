@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Countdown Timer</h1>
+            <p class="subtitle">Track every moment that matters</p>
+        </header>
+
+        <div class="form-card">
+            <div class="form-group">
+                <label for="event-name">Event Name</label>
+                <input type="text" id="event-name" placeholder="e.g. New Year's Eve" maxlength="60">
+            </div>
+            <div class="form-group">
+                <label for="event-date">Target Date &amp; Time</label>
+                <input type="datetime-local" id="event-date">
+            </div>
+            <button id="add-btn" class="btn-primary">Start Countdown</button>
+        </div>
+
+        <div id="countdowns" class="countdowns-grid"></div>
+
+        <div id="empty-state" class="empty-state">
+            <div class="empty-icon">&#9202;</div>
+            <p>No countdowns yet. Add one above!</p>
+        </div>
+    </div>
+
+    <div id="alarm-overlay" class="alarm-overlay hidden">
+        <div class="alarm-content">
+            <div class="alarm-icon">&#127881;</div>
+            <h2 id="alarm-title">Time's Up!</h2>
+            <p id="alarm-event-name"></p>
+            <button id="alarm-dismiss" class="btn-primary">Dismiss</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
